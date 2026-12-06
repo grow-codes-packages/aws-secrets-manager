@@ -1,5 +1,5 @@
 {
-  "sdkKitVersion": "0.5.0",
+  "sdkKitVersion": "0.6.0",
   "key": "aws-secrets-manager",
   "categories": [
     "secrets"
@@ -31,72 +31,72 @@
   "generatedFiles": [
     {
       "path": ".dockerignore",
-      "sha256": "bfceb3db30f484e43b9f84e4bda76aa26d363a264bb160899093c0a8e7b671c2",
+      "sha256": "1e34bd802b28b6b2478461ee336b3b7e04d7ef45d45115161b3f3d8a138efb18",
       "generated": true
     },
     {
       "path": ".editorconfig",
-      "sha256": "146db2444491120b3f8d5cd97a37e44539daecd2be166dad12d869e1ee68ea85",
+      "sha256": "f639c7dcd559071c48b680ea8af2abcfa99d9dade6a467e8af8b39c1a0d87234",
       "generated": true
     },
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
-      "sha256": "102407c6375d07f1dc0f00144d4b5aefdd7e73026dfdd79b35b63691cdf4a938",
+      "sha256": "30ba019b418e371e5014c916e92df9a9940a6826e7f5551d4509d084ab9d5466",
       "generated": true
     },
     {
       "path": ".github/ISSUE_TEMPLATE/config.yml",
-      "sha256": "474f919622d6c354e85f6c232e33f0122659c35b7641cdfaf44eafb8f1a0563f",
+      "sha256": "0220de38533bbd7bb64cb323963a162c6c57d68236ee0f4f2707dd238018765e",
       "generated": true
     },
     {
       "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
-      "sha256": "108e3261f6c74073d4da2e562acb2b13b2428e7ebb54d9d4c29d91f12587231a",
+      "sha256": "c7999f5a52cf8f403a9c1748fd4aba72515dd5b07588eb134f528592a35f9dcb",
       "generated": true
     },
     {
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
-      "sha256": "e416bac8cbd8a69791196bfc38152ead76e50f08c8c5ff52f79275b7d418271b",
+      "sha256": "13a39ee435cb297edecc4cb5e69c5099ed43782cd9ed92b78a0d4fdac12c3461",
       "generated": true
     },
     {
       "path": ".github/dependabot.yml",
-      "sha256": "2a2eadf62b5427bbba7b5a6403bd69713fdc80be2cdd0207e4d7a391817cff99",
+      "sha256": "e41f41fe82818b905ed39957b4f1428121b96f4e119a68456a1fa3634c90d21d",
       "generated": true
     },
     {
       "path": ".github/scripts/release-check.py",
-      "sha256": "a95acc41682dbfe1c7d6da15cf98e4b05b93966593e7a80448bd10da86be8c3a",
+      "sha256": "600184dc317f49daddde31c1b6d8359388f897485db423d3afe3e3127e6b9442",
       "generated": true
     },
     {
       "path": ".github/scripts/wiki-sync.py",
-      "sha256": "bdca417093cccabaf8bd12511e239eb34517fac4299d2e6c02d38a49647ca662",
+      "sha256": "718ffbae99339fae49fc969998350b7baa9ccbbd7ef1fb443c6482c35014a176",
       "generated": true
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "228f96c6c01fe1fd5b7549c4a2f789c745d853d3368a1f8c93203680240a4396",
+      "sha256": "39a88102fbeeed81799b5a1a856e4093fe478c9aa5db81ce1897381f5dc64c2c",
       "generated": true
     },
     {
       "path": ".github/workflows/docs.yml",
-      "sha256": "f1b5a58e92f66d0170164239d0c7347e39e62f82054569f2e7f9364213d9a6ae",
+      "sha256": "2f4f0a94d11bdd9ca5a592a783eca7474d56f337965a2ec103b02d5ac3c445ce",
       "generated": true
     },
     {
       "path": ".github/workflows/release.yml",
-      "sha256": "3c2219e6b2e54809e548e237fc7aed17776341e538b14718d402be3af135cce4",
+      "sha256": "b8cad3c2f4e8b049fcbf136592fc1fe86ea0229b090fb496140bd586dfee69c7",
       "generated": true
     },
     {
       "path": ".github/workflows/wiki.yml",
-      "sha256": "720cfdd9eaddc7701b8f18311a33e195fdc78621c7a9628a13d060fcfb51c76f",
+      "sha256": "e5556e59dca39a2b9093ed0b91bbac48253f246f24eaac59ac8baef1693a6a82",
       "generated": true
     },
     {
       "path": ".gitignore",
-      "sha256": "e7c1ead863df2736aef092e1b5cd5b28b201621dad369de30748f5b1ceacdcb6",
+      "sha256": "c97172c248e358afb40a7718e36b97c3dadd4ed71200d7a82b6b5c1a0725d0f2",
       "generated": true
     },
     {
@@ -115,12 +115,12 @@
     },
     {
       "path": "CODE_OF_CONDUCT.md",
-      "sha256": "cc1a98025fd23287ffbcc1f18137571ebb13d0926d1df1f8ae186c20c5dab54e",
+      "sha256": "87e7bc4efdf7c415345f4a11aeafad522ce868ce728d785abdd858d09e45b8b3",
       "generated": true
     },
     {
       "path": "CONTRIBUTING.md",
-      "sha256": "445e432dd1e00932108d219979f9a103dd05e32108551dd759c922abfccfdf5f",
+      "sha256": "7a2dcfdebee8c2ee5042e1db8b679693b67900ee0f23d112e7d413294100c944",
       "generated": true
     },
     {
@@ -130,7 +130,7 @@
     },
     {
       "path": "Makefile",
-      "sha256": "dad646d8a74e204ebaa1dc1c25bf19811cbf168a0768795a8dd94ff156950fe7",
+      "sha256": "78077cbe8b996a97bbd049adafe3197d60c162b8f028ebdacb6ca6da0444d9c9",
       "generated": true
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "path": "SECURITY.md",
-      "sha256": "dcd0b2b8368c532aa68c1e761808c7ca8a497f9ff9a838462b79d35c147b583a",
+      "sha256": "04438af2b02805296b22339f78e0a834beff7511a712c6e548018c33ffae6b95",
       "generated": true
     },
     {
@@ -200,27 +200,27 @@
     },
     {
       "path": "docker/Dockerfile.go",
-      "sha256": "109edbc7ede13326d6ebff24a616c69c74c6a9cbe548484e889ba275c16c8fb8",
+      "sha256": "96ffeef5a59b592b066946406d287a44b66c8bfe2151d6eb3a2e88c47e269570",
       "generated": true
     },
     {
       "path": "docker/Dockerfile.java",
-      "sha256": "2bbfcc4a75d21f536f2f340f9a70119b13852ff91b7ea83f0ea86d6573549582",
+      "sha256": "b3e173f51821ec84e11e185d9f4946a8c8be00985e13f870edcd49d9e045fb91",
       "generated": true
     },
     {
       "path": "docker/Dockerfile.python",
-      "sha256": "0cf8f29f1fb6213139baa4f4d26e2f49deee0680f513907f44306d7988b08647",
+      "sha256": "57ddee266ef3124d70ae790226bd89ef71dfba1a69bf81e404834ba7dd22fddb",
       "generated": true
     },
     {
       "path": "docker/Dockerfile.rust",
-      "sha256": "69b5fd23d05553e5723cddc4ea19d491747ede3559b0278938fcbc81964fb240",
+      "sha256": "d21ff054b8426e71a3b0db6637efca09806e048af7873d97e0459f8c1ca1c105",
       "generated": true
     },
     {
       "path": "docker/Dockerfile.typescript",
-      "sha256": "d6df9ff75e3aa50d3f7bc89ab37a6283c65ac1f941094e516521adc4eb1a5619",
+      "sha256": "f0b9449a822e7872df65ff62dfaba72e4b6758c282fce01239e6604910b40dd7",
       "generated": true
     },
     {
@@ -235,7 +235,7 @@
     },
     {
       "path": "docker/bootstrap/lib.sh",
-      "sha256": "764f15e38b8b6546815d25c8abf5230fbf4ff7f9e095e4b6b4bf8d12c4ef3763",
+      "sha256": "5dcaa9ec3d99a46a416cd35d6b47bb8b442f36cdba4e5e0ea3de446021aee870",
       "generated": true
     },
     {
@@ -245,57 +245,57 @@
     },
     {
       "path": "docker/compose.yml",
-      "sha256": "afcdc13ae2b81ba51aca975d626ade228813fc12df2495aacb24e86ecf952f9f",
+      "sha256": "07a64caf1a54a1cd66728ff7c15504b25209c9624027018f445c3a8e71064da7",
       "generated": true
     },
     {
       "path": "docker/harness/compose-run.sh",
-      "sha256": "6dd25d82643dc5fffaa4d0ee793e400489d9287ecdaa117eb769b922191c61f6",
+      "sha256": "7b1ba1e0fd88128c830bd91a6549af8600873c6ea68fc6e9a15409b6f92c96f6",
       "generated": true
     },
     {
       "path": "docker/harness/wait-for-http.sh",
-      "sha256": "df8a519f12070657cbe0300932f2fd297696303ab354983b9d5886424cd50ed1",
+      "sha256": "b8b4383eb3939c3d565a367d518edd30ffa548c6b6e8c9341482f17a4592ee4b",
       "generated": true
     },
     {
       "path": "docker/harness/wait-for-tcp.sh",
-      "sha256": "757ba57055b694fcdf8309932a2cbb0eb1699a5bbe5e4835c50a0626018b5420",
+      "sha256": "ee75641bf654e1426d838db83bd53da97c2fb75d7347c4fdcfa4b4b349034fad",
       "generated": true
     },
     {
       "path": "docs/.overrides/.icons/grow/logo.svg",
-      "sha256": "397f68d27bc4595e02b4918b7b5ebf1f48a1a6638c3571402b6141d3a23e39b3",
+      "sha256": "ece8cd5c4cc4bca40c74ee592e5a0a071ca98be9c643afbcd99744295e1cc5a2",
       "generated": true
     },
     {
       "path": "docs/.overrides/assets/favicon.svg",
-      "sha256": "f507c2d2e60b2074708d8aeccf8bdf6875b1a57c2a198e388f52088293c867ce",
+      "sha256": "465f6bafd238e64e8be28708f7ee9dc8f693cb843dc9742af982e2f7ba5f819c",
       "generated": true
     },
     {
       "path": "docs/.overrides/grow.css",
-      "sha256": "400ed48f6319c99f8568d8dc89a36a7298c1b3b8da9e9ba1a0db83f21b2ff6de",
+      "sha256": "b8a07ec01c1a11a41e8e79b9fd0a0102163bdd5b1c74a0d6af1cacf2947ac08c",
       "generated": true
     },
     {
       "path": "docs/.overrides/main.html",
-      "sha256": "44a033395f53e6e511218dc4119ae6322514f6b69e0444111a4f4a0d0706f610",
+      "sha256": "f1df360401a7730e10f2acf755e21f47c5bea8a81dfd34c1e67ea04f1fb4c5fd",
       "generated": true
     },
     {
       "path": "docs/.overrides/partials/copyright.html",
-      "sha256": "567a6786221a60b170cdf6ba236d7dfb8c9d0646e64bcc43e978559040fac4a6",
+      "sha256": "e8247efc54afe2d2f09dc876d73ec9fa4759ed96b5fed69fffadca1b4e7d1795",
       "generated": true
     },
     {
       "path": "docs/api.md",
-      "sha256": "d4a74c433d87ad64d1db33516c54be4e57dd77112a4ed89af0499b05ca36f78f",
+      "sha256": "a72101abe2d48b3f713341819937008d4304c219be0570608e962a50a275b0f2",
       "generated": true
     },
     {
       "path": "docs/client.md",
-      "sha256": "bd74a64b544aa3c537d0451bd2cffb0e458afb218c9716f0297f9da718c886bc",
+      "sha256": "7f5724cfa513a05844470ac93de660a7d380e105a3415f7c68e28b15e677b516",
       "generated": true
     },
     {
@@ -310,12 +310,12 @@
     },
     {
       "path": "docs/docker-testing.md",
-      "sha256": "fdd560301c65ded2314f8918d45432dd8ede3bfe54e6f2ac9079b760db95d6b4",
+      "sha256": "095b066a1178c0f265edfe59df132d7ea47667deff8d19809fb2952eb8816b79",
       "generated": true
     },
     {
       "path": "docs/errors.md",
-      "sha256": "1f9e81ee3ab2c78b9cdaf6667823a18f9a374cddfcc41ef508ba2ac036ef4b21",
+      "sha256": "63af55aa9c66e9f128a3d3c392c89ecbd85f99cd84f6d8d1350a59966a9d7e62",
       "generated": true
     },
     {
@@ -325,7 +325,7 @@
     },
     {
       "path": "docs/hooks.md",
-      "sha256": "e49b390fb11dda7efd376c59adb221c8a26ea5b72bc3143c6e71720163786cd8",
+      "sha256": "a935f70f9563f9126366d23c4fe9bc4525fa8b26e791256c4afdf32183358043",
       "generated": true
     },
     {
@@ -335,12 +335,12 @@
     },
     {
       "path": "docs/install.md",
-      "sha256": "0f465dbfeb1d194497a6aedd269dea6eeb86c22e0563e509c2fc4d7313937bd2",
+      "sha256": "3cf5d9a61f38569a30e2eda83cc94d31762bc42149287910820e93bb1ef22ee3",
       "generated": true
     },
     {
       "path": "docs/license.md",
-      "sha256": "286dbcdcb8ae10198d95f7595cb344318b6879a766e3890569de404e91b3227f",
+      "sha256": "a17444326052bee0e7d48bebcc08130d7e22fa7c72c057d10e512bdb4bd95549",
       "generated": true
     },
     {
@@ -350,17 +350,17 @@
     },
     {
       "path": "docs/redaction.md",
-      "sha256": "26ad0e11270c3fc0d2c9063f233494d5917d8cce21c0683d1ebbcd2f66ca0f58",
+      "sha256": "d189649215caf6a9dbf49eedbec66c98467b5456c30e0e85ab7a2d63838d1e55",
       "generated": true
     },
     {
       "path": "docs/requirements.txt",
-      "sha256": "83a0cbff54f9014c77d1404a17e9881a0e15093f6062cdb89730994b3828262e",
+      "sha256": "5823d863d58f5b3c092ac43210fb0b45117a2ac56ea30518f2fba54f661260ef",
       "generated": true
     },
     {
       "path": "docs/secrets.md",
-      "sha256": "398149f513e098d059023fab88b049b7c5713df5ca738bb8a4ad7c17d01985cc",
+      "sha256": "6b7ce6b2b1c8792492bb096d9fc6960f5b0b34e0585ae31d8f43f7b5b7a78b10",
       "generated": true
     },
     {
@@ -475,12 +475,12 @@
     },
     {
       "path": "go/AGENTS.md",
-      "sha256": "a60d4fc8016c3aec63ce3b5550aeab0629967244d2f3ddc9d068c6475298d278",
+      "sha256": "829c4ddba3fa8896ca9d7896b1524d12ba968cc9a7d129d790ce658e2e59c108",
       "generated": true
     },
     {
       "path": "go/Makefile",
-      "sha256": "12133155d896891784341560222780ca478ab519b9c363cbf07d9a9e305b76a0",
+      "sha256": "014ebc8792bec1b1b76f26b693b81bcdf1022a2f7bbd75586e806a644debc2b7",
       "generated": true
     },
     {
@@ -500,97 +500,97 @@
     },
     {
       "path": "go/core_closedaddr_other_test.go",
-      "sha256": "fcac531f4066d93239efc18466865ac10ac724bb4d0c24b471a3ff0f63b6dcee",
+      "sha256": "4f2b1dad1c70b9ddbd12408f4b5b1816dcc5c2f25548e57c71f98f460355bfad",
       "generated": true
     },
     {
       "path": "go/core_closedaddr_unix_test.go",
-      "sha256": "47736aade1c82abf195fab226db962ed618cf27557ec67cff1f5f3720ae34f3f",
+      "sha256": "5204db4c8497d6712b8e612833eabc3d1324c9641cbb8e271a818e72e7a83c15",
       "generated": true
     },
     {
       "path": "go/core_config.go",
-      "sha256": "c002527138517239f33f5132a5c40b2287cd29ec6440911a7eb08720fce8c085",
+      "sha256": "c4b4c74c54ba177717086ac726ec2866db97fddcc8c9cfe6cbcbd36b33c88500",
       "generated": true
     },
     {
       "path": "go/core_config_json.go",
-      "sha256": "b0dbc228d60a3de5517e9cddd479917281fbcfcd1d43973054ad1a8b3982a891",
+      "sha256": "f8ed55cbca380c3b88f99fef22707aa9f8697c69f1a494ace3b6b55e969016f4",
       "generated": true
     },
     {
       "path": "go/core_config_json_test.go",
-      "sha256": "25a775aaf8b525c20f2c915096706f4510952e3f32052737128aa484e8bbd563",
+      "sha256": "58c74c6f31edfd823381f0dccee5934229877bfded0d9a3479ff4ed1471837d3",
       "generated": true
     },
     {
       "path": "go/core_env.go",
-      "sha256": "9e1a88eda2daa8b28317f8493ffac1ee53c5c4693654a110624bfcaeef798f5f",
+      "sha256": "cd7d1720337b6e7444ed144429e515874a9048432e768e3e2de34294860cd06c",
       "generated": true
     },
     {
       "path": "go/core_errors.go",
-      "sha256": "b2ab086147443247f315969b457ac6c62209ac1a195ffb2833f85982d901b88c",
+      "sha256": "f6ae5d3962246bb5e04cbbc9d11beceeac12e89b9745b19b1a52b25f3d487e78",
       "generated": true
     },
     {
       "path": "go/core_health.go",
-      "sha256": "d47117e9e7a7cda34e5b5c38df75988cac8c6bec8574edca862ab4bdd6bdadee",
+      "sha256": "354a8ad42ad3209493005e237e9cf23bfe28349c8cf4401a7b647be91148b98b",
       "generated": true
     },
     {
       "path": "go/core_hooks.go",
-      "sha256": "2d9ade1e9700b8fdb640a0bea1efd5ddf0ca1bddf1eb38f53d5cc83c64985d17",
+      "sha256": "3ea1814c43bdca4715e85ee8a16958d73d5e73f7e90af090f9321b804d06b74a",
       "generated": true
     },
     {
       "path": "go/core_key.go",
-      "sha256": "c27212a48ecabd05b52f0395bdea6f8585d6618e441091f0218f5f54e9e1ddbc",
+      "sha256": "afed6860ca3d45a38b1eb55a62b1c8d1476b042c4f43bb202a8100608272e017",
       "generated": true
     },
     {
       "path": "go/core_poll.go",
-      "sha256": "7e41e8f3ca0f1ee335c278feb58241e5c23b6bfb1cf0162b729cf721de26f87a",
+      "sha256": "726fa173b68abbb7f9dc247c3198ebd2eab09ff35c7a02449cc3b12f546295b4",
       "generated": true
     },
     {
       "path": "go/core_redact.go",
-      "sha256": "3e4c357133d77b03c2dd82f585c0f70a7992486a89335ff43e90060b5e8ed8b0",
+      "sha256": "c86701619a6e6b133da592df426e46f18630c478c269151af5fd7e39d38ac5c6",
       "generated": true
     },
     {
       "path": "go/core_retry.go",
-      "sha256": "1bcf8a33d7c35b7ef2bf883ff02f4dcfbdfa1e02238c4d91bd11b318756e2fd4",
+      "sha256": "02a57218742a11e8edfe203f280b3ea4023f905e806bc075f242b5e0bffc9ed1",
       "generated": true
     },
     {
       "path": "go/core_secret.go",
-      "sha256": "2e653e6d0a0642e8592ddd529882a8f727504cccf15f5d62bacc7fc69f0e111e",
+      "sha256": "42dee63e0b72c97834bfd5881bd5098078a06c65bc44284cfe77c79355b5aa76",
       "generated": true
     },
     {
       "path": "go/core_testutil_test.go",
-      "sha256": "c1e9f1151244d0220b1edae7791da388182c40e3003b1077f91ec9ba88f3c7b5",
+      "sha256": "bfc04a08add894176b6064c7285c2f4603b4877ed628a3dd7c782b4088f81ece",
       "generated": true
     },
     {
       "path": "go/core_tls_test.go",
-      "sha256": "7392adcd9cc7b9604ab0e0133261be410c3f534010d6e62adb4b063c1bf3e4ae",
+      "sha256": "5a10cdde246b6e2dded4c07eaee8c03cfa65fd4ebf85bbcefe08e47afe0d821e",
       "generated": true
     },
     {
       "path": "go/core_transport.go",
-      "sha256": "e5aba93b0e567157ea0c35b3e27e5ff019426e2cee504a29661cb9ebddf32ded",
+      "sha256": "43c1286fa38e4b8a12fe0b97aab7f85aea977d442425f0b5049f8290cf018b4f",
       "generated": true
     },
     {
       "path": "go/core_transport_test.go",
-      "sha256": "7f3cb03f2afb101c1d8d202ba406aa8a5de452ad578dba4c136ee9b83b1c7e17",
+      "sha256": "20035818ec066cd968a2a5dc4c6910817970e702298b531a5a48d180c46b6ea8",
       "generated": true
     },
     {
       "path": "go/core_units_test.go",
-      "sha256": "579ac15c5e316b2e5870f5f6b9c545fb14ff7800e82f17bd5dfe67f3d9fc2de1",
+      "sha256": "415107ba882fc9563d6c875d816563c197378a1d508ed29a293555df1d3603bb",
       "generated": true
     },
     {
@@ -605,7 +605,7 @@
     },
     {
       "path": "go/integration/conformance_test.go",
-      "sha256": "e0ccb39dfa2da8609acb1a642c622a4b75e40ce636fa0b90269d28ebf7ea7b53",
+      "sha256": "140fe74c6049c430ad4a7b3561ead07990a454fd595986fa5da89278d646e334",
       "generated": true
     },
     {
@@ -620,22 +620,22 @@
     },
     {
       "path": "go/internal/tools/covergate/main.go",
-      "sha256": "ee8c245aafd0a2117083b82920dcdb50a4026f325c46c73d1781da8ca9efe0e3",
+      "sha256": "5d59755bbff85441fe13f7fe5b8bca66ce4ec9a25f084f3e05dadba010084218",
       "generated": true
     },
     {
       "path": "go/internal/tools/covergate/main_test.go",
-      "sha256": "b649d40f794a33293c09b723af4c62e2284289228241dca0b8f2b185a51382ee",
+      "sha256": "1d5feff47e1b5f6fe56756a146c60f09b45e45769472ef3f34178ed8205e3991",
       "generated": true
     },
     {
       "path": "go/secrets_cache.go",
-      "sha256": "0146fb1c1cdab6fc663552baa4566fa784bf9dbdeec0e87df000f6286867eaff",
+      "sha256": "eeab07cb81d2f55a4accd6a2be337484388bd5036cab9d6ecd1d716e5dcca264",
       "generated": true
     },
     {
       "path": "go/secrets_cache_test.go",
-      "sha256": "78c9fd7ca1d8179d5c18265e4a4aa02188f2a9b4a528b7c5e03b0623c2b6b05a",
+      "sha256": "aa3ec2e9f7f4768681b544154a8b4a426aa78e7fc3b1b256211c48a73c47c980",
       "generated": true
     },
     {
@@ -650,67 +650,67 @@
     },
     {
       "path": "go/secrets_loadconfig.go",
-      "sha256": "ce2cdfe4ffe17b6f5764c73eb87a0d9c975afcd449fa36b45e3aa82a666747ab",
+      "sha256": "8c8a3357ca0241c562de1b61495f257aee5da0ce816ea3233b33df7a22b21ca9",
       "generated": true
     },
     {
       "path": "go/secrets_loadconfig_test.go",
-      "sha256": "2b0bf4d88142bfba22d4d2f0b09ce979dc662afd9c981fff044971217b4ad10d",
+      "sha256": "8e7e128d462cce775852e13d2caba249ae3f621e83d6188e35297aa183a1a49b",
       "generated": true
     },
     {
       "path": "go/secrets_provider.go",
-      "sha256": "e6c60f731b243801804856bde1fc0c7f73979a199d9806a25a175f1245485704",
+      "sha256": "a64a6964e69807c82df904b332adf9520c5fd74127e04c4caa27afc35c6d7a24",
       "generated": true
     },
     {
       "path": "go/secrets_provider_test.go",
-      "sha256": "43c189fccd69f08ab5c161b6b5cdde37569a234bb5bde919e153d081e656efa7",
+      "sha256": "586f44ba542542bdc1c810f4af3bc58122ac0ae84bab0a4f7265c23bf05ed65b",
       "generated": true
     },
     {
       "path": "go/secrets_types.go",
-      "sha256": "ff9a549706ba159328fcb84f45074329a8d3ec4f64050400941ce66b4f5fd98a",
+      "sha256": "be15392db2f07248ed52aee11c020d862660d15884e096c058d44a4bdb804054",
       "generated": true
     },
     {
       "path": "go/secrets_watch.go",
-      "sha256": "a8e1bb4db81efb7382d397f067db3040ae3f648fa53196e908b40437d4b0afc6",
+      "sha256": "5cbeb1ef3f9a3a2fa77adb1ea73805ba1072ada37bef0500bcd34925a16b33fb",
       "generated": true
     },
     {
       "path": "go/secrets_watch_test.go",
-      "sha256": "77f53a87b8f56cda50af7a4557cca89be9f58f256860ad4c7d6e2f008215ab46",
+      "sha256": "f59cb1a5a20d1c834544d9edc55162dca92c52df490ac124a0e28a0c45ef9097",
       "generated": true
     },
     {
       "path": "go/testkit/core_ops.go",
-      "sha256": "abf6b01ba81d133e41a40e08a0ccc277a6fe7a025eb1cbafdcde71c35f90cc63",
+      "sha256": "08c8b2fef51f7a8ea4ec42916c9eebf39ce4f38ca93900cb3f39f55abcb02452",
       "generated": true
     },
     {
       "path": "go/testkit/runner.go",
-      "sha256": "dde82ff6db021f93df3ff53f14d6bd727bbc6bb4dbe4f0f7e52a87ca24a122b4",
+      "sha256": "a70b35b8afdb21ee96a5336a01fc616a06f06833101648acb9fb738e2856fee8",
       "generated": true
     },
     {
       "path": "go/testkit/runner_test.go",
-      "sha256": "72cb6df1460e5b903a7801f8da83ef2861046807cdec1a27584112e97fbc73c7",
+      "sha256": "4ea168544b14cfd900ca2520a1bb5387da4826e2705627a60af8d425403a9b8b",
       "generated": true
     },
     {
       "path": "go/testkit/secrets_memory.go",
-      "sha256": "537abc6437e221df8a0606c1d37b64b0ff56caf32e51844c47f7d42569f809ad",
+      "sha256": "9b5544071f1651777c3a9bc0f45bf529dd4b2ed84d8dd549089862c75e37ce8d",
       "generated": true
     },
     {
       "path": "go/testkit/secrets_ops.go",
-      "sha256": "19d316553f2243a841962a2020db7570ea0d488960bc388434b5436cb90c959a",
+      "sha256": "086bd69a630e11735d6b6fda72c5befd68ef2d8e2a8d94c3a131228d1f2025df",
       "generated": true
     },
     {
       "path": "go/testkit/secrets_ops_test.go",
-      "sha256": "cc890865b5fd83d2ea343881d46df54a89c260de6d55f3bfddf01e9f13b0a4d4",
+      "sha256": "6d31876651eb74efdc80f65ff8b30b20f808042726a1c9506144c0de79a5c5a9",
       "generated": true
     },
     {
@@ -725,12 +725,12 @@
     },
     {
       "path": "java/.mvn/wrapper/maven-wrapper.properties",
-      "sha256": "e67de487071199117b7c9808dca5f56c73a44b656c925140ec68761947bdd384",
+      "sha256": "5253b98e621741c98d3f73647973dcc44b22511c96af73971ce6d88f12fb84c7",
       "generated": false
     },
     {
       "path": "java/Makefile",
-      "sha256": "4185bc43b8a51a684b0369d4a1ddc5767a57fd17f3a2e0644bfe24dab80f422c",
+      "sha256": "93dfcfc5d50b68e620723f981f425e23b645603e2aa082adeebb839663da4571",
       "generated": true
     },
     {
@@ -740,12 +740,12 @@
     },
     {
       "path": "java/integration/pom.xml",
-      "sha256": "c6d87181f608f70d364e6b0a4b2869ea64265d8956799b355d84405152af9404",
+      "sha256": "379df9438aeafdb66bd5da5a93e29bb64a19d16f3620302ef7f372dd5f1dc10e",
       "generated": true
     },
     {
       "path": "java/integration/src/test/java/codes/grow/packages/awssecretsmanager/integration/ConformanceTest.java",
-      "sha256": "1c630b7d60009678e1678dfbcca581a868b9d12c725b0b6da0a09081b59532d3",
+      "sha256": "a088fff514f22baea21fc28a6ac7b962d669e69b19552249997847a237dbf883",
       "generated": true
     },
     {
@@ -765,7 +765,7 @@
     },
     {
       "path": "java/pom.xml",
-      "sha256": "802e8d31eada0109afdd9c7982b6ab0438807b3ebaab6390d8b403976da2ec8e",
+      "sha256": "74909fd64498c7e79c781b8c2d9ff5aabc9f687475266dc6229530a0496211e6",
       "generated": true
     },
     {
@@ -785,152 +785,152 @@
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/AuthenticationException.java",
-      "sha256": "5ce88eac58d4bda5e9b6be4f780a9caa9e92f9b79aa0c8f43ce8dea5213277aa",
+      "sha256": "02664e27efa61cc4fd80cb788ba49e7ff12a4ef8761e84e875231fb768aad17f",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/AwsSecretsManagerException.java",
-      "sha256": "92d37291c90224814fb2bfecc6f903d67cb94560df0046d51853f8b92767a580",
+      "sha256": "ba1e4d56f429ea32a20caffb6f9572b6f3cc11196d5206c00549065ba723cfc9",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/CancelledException.java",
-      "sha256": "9dee20d8089b9cf203d583e2135173ee3b79859f773d215779bfceba0f602be3",
+      "sha256": "8d093a54d9274879156b001b4f4e76265f6acb4aac0d81eb685404c2892a958c",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/ConfigException.java",
-      "sha256": "53d6a45253d72a29a3678c0a7a171aeb863f0828d15f5c6c4db3f6ffdd03122e",
+      "sha256": "2ec35906c42c9a7fd8d2f901d2dba207147626b93cc09a1b9e08d152926c5c6a",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/ConflictException.java",
-      "sha256": "d76cdfc6f3934df90cc562cf1e1eab1e6bb2449c3f252195c21dbcab8447a5d0",
+      "sha256": "d1025b90b1167c20cf73362c0213bae9bf38618bb769c511412e51d000071fd0",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/EnvReader.java",
-      "sha256": "a9ec288e52ce4b2dedd7efe3b72bb3b6619c500728b107a04dea54adaa79c805",
+      "sha256": "29226d16123d3a2c124124490c12826f09f096b7003045ac329c7ff87ccb3ec0",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/ErrorCode.java",
-      "sha256": "c4d189f6c9d2b53fb1701c1f6c9f153c09b4ffb886c91742460a5fc92ececdbb",
+      "sha256": "dedcb66daefa6e9c16daaa9cb8bf338d1f3d8ed419a9544cb5de857a7317580e",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/ErrorMapper.java",
-      "sha256": "fe74c586595d50638b723227245d2ccea8ace6d6383bbdcee4333eabbe1dce88",
+      "sha256": "36a2b71622c89680f248bd4ec4d3082dea2c271d91f3bafb6257409e3e4610f2",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/HealthCheck.java",
-      "sha256": "5aa137544460c27b1a6b0809565a6f9141c7e12df91491f049a76cc94b45be34",
+      "sha256": "48570afbbc841e75e1eea5ac0fda1eccf580d74beb8ac97ffcfeff654c8aee3b",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/HealthStatus.java",
-      "sha256": "8fd6d5537f7b441104a515aa30879d7a638c7819915b0d4288633d3e189ebda9",
+      "sha256": "2eac0bee7c16383d16bea44c8027347118092d8b8820a6ff0414d39d209a7a8a",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/Hooks.java",
-      "sha256": "cacaf6e69cc68b462f6de8cf4d9170309079c96e8131d7444dcd05cc20b0f672",
+      "sha256": "31a8f086fd5fecb887de7a4263ab819728a262fa6efc4a5b5644911a437afb80",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/HttpTransport.java",
-      "sha256": "beaf80be89c71e73fb8849a4d727c3a31a376b7459e00868698d479c7a33f867",
+      "sha256": "a0f8e0b85a568d87357abef4ae12a3514e9d9894fecd63dc577534a065360ff4",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/Json.java",
-      "sha256": "c6f3caaed35a39b7310adca2538cfa40734aa78b26667eed9a63947a85a36379",
+      "sha256": "cdc7d14baaa20f06dd55fe081b825bb2ed30716e0e19404f6bc6c9cdbf3cbb89",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/Logger.java",
-      "sha256": "2491abd7f95491a7924a8d9cde1e76871706c2f447626c4e62450484c38db9b8",
+      "sha256": "ad157020a8ccf117553c07521bad38cd324416dba7ab83013417890c9f43e480",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/NotFoundException.java",
-      "sha256": "e45ed0eb70ead6996226a6ccf3e3c19bc71daec9881c819a56fe6ee5ab6bdd5f",
+      "sha256": "58fabec40038877ceeda2d5261761d69290e8eb90774565ce5cc66b46619c098",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/PermissionDeniedException.java",
-      "sha256": "9e1bac4eb139c331ba4da46753392492f071477e059c33c3d5f5bf969c9fdaf5",
+      "sha256": "0fef5e271cac6262dc407511965d6b0bbaa4032209c34ff26766faf3719700aa",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/Poll.java",
-      "sha256": "e339242abb38f8a49874557adb7d043cd9224f5003aff0335e2791195c532ebf",
+      "sha256": "7945cce537abfdb5dff49177f2355c73eb6b5581126654424897794f007d0297",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/RateLimitException.java",
-      "sha256": "b350bae8e885e9c93ea7449eaa25886996020186432810ce2ca252931e67105b",
+      "sha256": "63cbd1e62b55a97c86672d90d14fda7b21a2c0da98bba36aeb711efe5f026f0a",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/Redaction.java",
-      "sha256": "46c4ed8ed355a4615160740464f34f12a2cfb38ae4c6da2e3d050247955a646d",
+      "sha256": "fbc00f9976c601d0b7cb5c139dddedf7d9f878649cadfa4d0d7afbb5ec04ccb1",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/RetryPolicy.java",
-      "sha256": "7f90de61b9b44aa1130d2e906d2a94a152a38c16d34b477ed2249b3aeb98164c",
+      "sha256": "a8967ddf334a83c818d74edd9a3b1e8e2c8d210e27c8f058836cc58cfad81e2f",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/SdkInfo.java",
-      "sha256": "30bb3bfdbc2d2aec07ddfdb361df04ad42fc587ff6872cbc902240455098920a",
+      "sha256": "e7a4567d1110d748f92adba900d1746af7c2840012ca48cf104e1264b7b9b03d",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/Secret.java",
-      "sha256": "0bc79ac3a5757b0a6e9e24a187e71c7404cdd8bc4af502cd75f6ea1c5da9ad1a",
+      "sha256": "c0e110e2eaa9ff390b83d17f26bfc2b35cf0d3a74e0333a58d48afc27e770e45",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/TimeoutException.java",
-      "sha256": "a7b3b8e7d7e86798df05167cb0a30a71c32bce6c6668c65fa280f21b18aa6e4e",
+      "sha256": "6d5aeba736023396c271a0994b091df3be7abf3a0278d343def57caa7c8c3585",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/TlsOptions.java",
-      "sha256": "6459c0cdec7bd76221c1122e2e337508da34a6c3986b83b2ea098d624a7f47e1",
+      "sha256": "60ecc0a98cbaf9455c5152996abf368bb0313d85fb643f3d9b46e1359e6fd109",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/TransportConfig.java",
-      "sha256": "e18fd861d1f62b3590090017ca650ab2211f5808c4103b500ef3323a518dff00",
+      "sha256": "e8f0ea5045529403e939e270cd3faee48e6f60f17e47da36d89091d730c3fde9",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/TransportRequest.java",
-      "sha256": "db5c46c24783b58148ab13b23d82eac22043e6725e1d096e5c1ff543ccbc6920",
+      "sha256": "542722fd34885c3947c2317ce6c3af579dc6e3504868211f609864e1c5f1ef82",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/TransportResponse.java",
-      "sha256": "9921d23263ffa5e5ef2a84351714362ad4b0403b9673d5a283512ddaa4eeef4b",
+      "sha256": "fd2ddbf03e8879e9d4edc19febd0cb87c4e02d15045c950db776b5710aea0419",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/UnavailableException.java",
-      "sha256": "61cee185b55e26b06a58ccba9c5559ecf0fd59f2d10b247978b98141e5574c17",
+      "sha256": "eb006d88411f423f1e63f42c011ce97dbee2076af0fd1b1e4fde25bbf38216bc",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/UnsupportedException.java",
-      "sha256": "d41f27bcfe7985fed98d4ff0e6cabea05a6b9f798b81cba64177e0dcbdfc7b23",
+      "sha256": "fa2ddf0a88df62d1f8fea369b7500382aa20adfbf5c4a33cb35dd2c5bc920758",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/core/ValidationException.java",
-      "sha256": "0de6e6cefd460a0475c09ba92ae9ee166ac7d190e2c3a6e948c140ac0091b1be",
+      "sha256": "4502b7b3c5d9a0e978a1e4cfedcf3c0cefa6cac729d0b7a6020d2aef117374ee",
       "generated": true
     },
     {
@@ -940,167 +940,167 @@
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/AsyncSupport.java",
-      "sha256": "53544a91f656588d20ed1817081c3289b81bc1319822d97fa380542d827aeef3",
+      "sha256": "36bad73ab8ecebe9b26e6b0a6882125395258ef2e72fa8a19d51090f2aadae53",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/BaseSecretsProvider.java",
-      "sha256": "55a9957ae9ae853518387c7914645c714bd77a4495bc23060af07737e5381fe8",
+      "sha256": "91d582f267a1aeaffaaaa4f000255b1da3ae93ce2d3c7ada05624a3ea7b4769f",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/CacheStats.java",
-      "sha256": "b781a6cb50044ed54a88622cdcca0503a67c84559db49e6065de062f8b7fbfef",
+      "sha256": "c920af2b1d3b637e139cd8285b7bb6a5ba5b646eb4121404d1e95140156df9a2",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/ConfigLoader.java",
-      "sha256": "b92dc9212dac3779b74917af83847ed0f3925b9ec6db0121a19d822786c0bbe7",
+      "sha256": "5ed076645600a250f36e5c1d4f800714d05ba0bee31649161cc0989aa993ac0b",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/DeleteOptions.java",
-      "sha256": "2e12b6f22a39f7f2e4f3a26e71d35d6f9c14c44d92d251e521c2ac0699b6f0cc",
+      "sha256": "b74dfab71bd16efd428e28c86169f59e96d0347f34b63c5e1b62fbc080b0f91e",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/EnvLoader.java",
-      "sha256": "ed484ed51147cb4460d6ed906748e77667b30e7e65d1ae796eabfc8da3f8156e",
+      "sha256": "ca9841b6c875cc8e3d3fe952c5dfe8f173ff08f826300cd2e37e5f75200623e0",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/GetOptions.java",
-      "sha256": "309b7f5db3dcdbb9a555dfb1467d7bd9af17015b5b23b4f7bf0bd73a59eeef1a",
+      "sha256": "ff0363266c135617231ff81a41eac69bb6ebf9fc8beb4f8aa197376a84005217",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/LoadEnvOptions.java",
-      "sha256": "24358464ffc77c06e18c02fcec6a21a4bed9a10ab2d71c7cd280c29b06a7a67a",
+      "sha256": "701a5035cb1846a65d09469075a0596a5d968104e3ef6ef7ab70578611632adb",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/SecretCache.java",
-      "sha256": "459db50f67a9e183e92cbdf052682e945fc4cd71107d2fb336e612c4a5d05259",
+      "sha256": "0e849a9c9802c337ad6025435b78d444658702a21c09aab775bbb8a4ce04c810",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/SecretMetadata.java",
-      "sha256": "9d66dbf74a52c1c9fa397e50af276901767a275ce1b131529ff5c27630fb067e",
+      "sha256": "650a71f5ed6f3bbf6a6fe6c93712ca4d93617ce04e5e402c3523d2c72b42f2b9",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/SecretValue.java",
-      "sha256": "8b486a2302a437b19a467bd91ec1491246e29e9759a631b8218ee4b7cef43dbd",
+      "sha256": "175112c1f9b7bf0fbb1e776f98859db143f1d4a8f2dbc75e37bb0d75f4e1e5a7",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/SecretsProvider.java",
-      "sha256": "d19b859ad311d0f543c1d076500e48d69e008939405ef55edbe520ecb3aeebf7",
+      "sha256": "ab8a6b9497fd90cc1cd1dbd21d534e15b896e1ea504e6155a4278a82f3ee1397",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/SetOptions.java",
-      "sha256": "01070df0717b9d9fa6364ab51b47729d59cf73351fbf840efa054f4837137ef7",
+      "sha256": "9429340d67ae743138ffb4d9a82c7a6c47d64ac9480169788885830e16bd93e8",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/WatchHandle.java",
-      "sha256": "f825bef0df0b90788161c7282c9cb9b220aae51a1e0dad8c2b168f4358ae6b7a",
+      "sha256": "4810ff7f24be0c3caf98b556617a12bcd03ed8e833674b67efa4eebf5968bb22",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/WatchListener.java",
-      "sha256": "52f83aff58ca47ddae63b4a9ff8ee4555aef7bbe2ff82a080f3f3e3cb61798fd",
+      "sha256": "9da0eadb9ef22d1a44a4a1849525a80a86fb8d98fa77a0be0860e9f5bc786284",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/WatchOptions.java",
-      "sha256": "8f06f814e802a6467909d4a3c0765865d4ec8d627ef3c0bde443ec71ec5230d7",
+      "sha256": "ba0847ddd8188f557d7942b4a351265c558e3162fcea7764e64828599a08f555",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/secrets/Watcher.java",
-      "sha256": "e11b40ee4a56673b6fc552d10b445f6336a1895a6e9762b9dbfb2dc68c42cda5",
+      "sha256": "9e39add1416d91da226cc0b38807cbce32ba7a3c7f51fb67cdcc71a13ea8857b",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/ConformanceOps.java",
-      "sha256": "d6a4ca4122d1c020228cccc8f6dda06ee4cd103a3bff1821082f5c1cfbaf28df",
+      "sha256": "b92cd4e4b4483cd257a202486c4653773017b7872495ec384501dbb0092e61ef",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/ConformanceReport.java",
-      "sha256": "132bdfcaaa1c4c25a8bce5c7e5a8617ad357a3c85b5943fdad4406536f285cb0",
+      "sha256": "628ad9932ba9496a4ea137b5d937445ad822ae5c2f31ad1ae6670383c6707b81",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/ConformanceRunner.java",
-      "sha256": "85fb8659ac6cf09d7579a555c892915f9129d7e8716c84140072c4efde03168e",
+      "sha256": "be89633f9650debba105ee4f910ff25f8d8a8c0caf0912f98a7bab3cc779cbf8",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/CoreOps.java",
-      "sha256": "ab36a08811c47408fcfb281f0ca5e0480ce0d1f991c62d85c8c71c55bd6a6829",
+      "sha256": "408ee1ed9ff95366013e67b2b5ff4c5eb0dd4bdcd6bcdae09282d4d9aec7230a",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/CoreTarget.java",
-      "sha256": "844308713eeac43f218884fcf789238b5a058c96a70604cd921859c8b352fc09",
+      "sha256": "89a0584612c0e634e0de8ded1ea133a80a2e6491a8b1cd05876100950969eda8",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/Expectations.java",
-      "sha256": "cd1f0ff426348d4fc8af768e9b415e56fbb318ae14ec9d9ca139c44cdd56fe49",
+      "sha256": "cd3962e0ed11cb10a4213a2b8a7081862cfc7ec4bf00525ac63a20d53a413e4f",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/JUnitConformance.java",
-      "sha256": "310e18aa77c01979ad66e52f1fe3fc2f3a6e2d3e2eacd3a49042031a157d0ccc",
+      "sha256": "8c7c3ba940cedd297875fe15ccda965832d9448c4615ea9666f6664c2313abb3",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/OpHandler.java",
-      "sha256": "587cd76c6cf0f7638cab651b1a3e8c1691d4e5a460f3dd4c38c4e83d6c6ad9f5",
+      "sha256": "bed82d28fb47a3713e4fa64d2712afc23420208f8479563c0808cb2806a6d8e0",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/OpResult.java",
-      "sha256": "fec27e3a7b31dafd343d207086f384cf5f693827e9bfe801b96925a2a710b518",
+      "sha256": "bccacad535ead8ecec995bde320d2cac83f782d3e0644896eafe63a6eb7f30fa",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/Scenario.java",
-      "sha256": "6b9c1718afe7ccab6d9aa5a275c104a8404925ba562b0db6ee5f0b417c5f1511",
+      "sha256": "a852258146fdb42be6190c30977cbabd4349892ae8377f5f918dff94735d519c",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/StepContext.java",
-      "sha256": "16c682f534e17f2ba9f1a095536d6bd528998afa25dbb848afbbf68fabb46bc9",
+      "sha256": "af010a3ee81b093746d8e9e58092bad5456278dc73422002a35802aecb105e00",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/TargetFactory.java",
-      "sha256": "db3e6e93b32e8ca7099dfc997f2b1250e19ca1896bc4bb57149c31a25b561732",
+      "sha256": "67c111b40781d7b1db3aee72bf8fb16f2ebdf5e62352112f7870f6a78cef1b10",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/secrets/InMemorySecretsProvider.java",
-      "sha256": "e4d0a0ec3b34cbada23a784fc969fa1f4d8f42a6155a151026ab245db3d0e9ab",
+      "sha256": "32a345bd95688d0a836bea17de21c113dedd50c06bc721518f7ea6f856d51009",
       "generated": true
     },
     {
       "path": "java/src/main/java/codes/grow/packages/awssecretsmanager/testing/secrets/SecretsOps.java",
-      "sha256": "76ba49df7ee3dc559a561cbb2547a4b9d798cf6121b8f52537927a39e43b28ab",
+      "sha256": "6900efda5629e98d36ea4baea9f99881de9e163706d3bdefb44cdd9a83028e21",
       "generated": true
     },
     {
       "path": "java/src/main/resources/META-INF/grow/aws-secrets-manager/AGENTS.md",
-      "sha256": "1d5f9603568da4833b90208fa4f72bf84fa2139c1be7adda78246b58f4c5ad2a",
+      "sha256": "7e3cbe4fb1968cafcb3f25f739f38afcdd96909cb8755fa938bb588fe96707d8",
       "generated": true
     },
     {
       "path": "java/src/main/resources/codes/grow/packages/awssecretsmanager/core/sdk.properties",
-      "sha256": "dd358ed80a14b64384bb58eafbdb2cb463a0daecd83b6c8efb9e3bf09472507e",
+      "sha256": "2dc33b77fca21a39dd1b222f59c3e7778c588e3b30fedb6b8e48fdd9586bad95",
       "generated": true
     },
     {
@@ -1115,47 +1115,47 @@
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/core/CoreUnitsTest.java",
-      "sha256": "506d9f05d3f01d947ba0dde35a91907ae9285dff8ca7d593fb3172e17a78a89d",
+      "sha256": "d98ecdc7671a7663b069a579a98048dd9ed2b25d5272ce94871d3288379b0971",
       "generated": true
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/core/HttpTransportTest.java",
-      "sha256": "8e1c06b59c15985e12b1fd70416744a6f799811ac543ff8e5a5527a708e8d309",
+      "sha256": "0b97b7fb5a95aed167f341ebe7857fcb35ae883e40b633a0ad6fbbe9583907e2",
       "generated": true
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/core/MockServer.java",
-      "sha256": "e7421eb3a5d47c69a23fcaadd123915f2671149ffcf6f3e25b30fde734d395cf",
+      "sha256": "1385d31f9fd62a0c718e9f92bf4399d3481e7b57c4f185719b9e53c01c006647",
       "generated": true
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/core/QuietJul.java",
-      "sha256": "830aba835a0f9bd9cc9a57d442b2ea1d9518ce405f5b02b5b0e58a9dc3afad76",
+      "sha256": "b0f472b5c13b66142047b430fe6b30ff79a79350f9757ca24fd3cf853e9d4b57",
       "generated": true
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/core/TestCerts.java",
-      "sha256": "bc98fe9787f6786b5c704e946f76b728a0dbc4e3dd25864709eae1b605e396e5",
+      "sha256": "bfd289a8c063d732d553a25af27abff7597bc1485eed017d16a3c249d9d82cc0",
       "generated": true
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/core/TlsOptionsTest.java",
-      "sha256": "7d818826a227dee7d0b76589016c01734eff1596521ec2cbd065d81212726088",
+      "sha256": "9f67c86e30d40a3e01975db660e389a363e7ca54fb3d759bf7bdb0bd646d8095",
       "generated": true
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/secrets/ConfigLoaderTest.java",
-      "sha256": "a2677927093c10ebcc8f6c653649f9d0e110dd8035a0578fde0322d4935d08a1",
+      "sha256": "bfcc2f3c7f68cfa65915001df94d1e01a2df2b4aebe92d15b1b2af36440a2541",
       "generated": true
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/secrets/SecretCacheTest.java",
-      "sha256": "721e4a79fd4fb46333353b9419122f90d8e4ee1b97f01bc1634aaa70d8f0a5b9",
+      "sha256": "a2b0190540f6d611438488c56569cd08362008b155124dc7d231c1204c1b18ab",
       "generated": true
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/secrets/SecretsProviderTest.java",
-      "sha256": "17a1c0f3a9a70a3a0c277e3466db2ed62fb299dfdf8a4afbf97c164c4bb89320",
+      "sha256": "2cd0dc54e613d1f6f067b9a09636a5d2ae0216b3dcf044eabc6b0af4111b0581",
       "generated": true
     },
     {
@@ -1165,17 +1165,17 @@
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/testing/ExpectationsTest.java",
-      "sha256": "2af3fe16c85d136f48902f4220297964b940409cd7548772dfee44934a599c93",
+      "sha256": "14a58644d27c6d251dbe906def0a255e9913c627fab4a153744c23a00514d49b",
       "generated": true
     },
     {
       "path": "java/src/test/java/codes/grow/packages/awssecretsmanager/testing/secrets/SecretsConformanceTest.java",
-      "sha256": "0bd3b1b35f419918c1cbdb6f8ac9a32aa385d07a5dc33e05e15e4a07dd069caf",
+      "sha256": "4e1f1230df491c3bc8740f960bf4a647dc9acf3d452a26fb9596b0fa6a79a7bc",
       "generated": true
     },
     {
       "path": "java/src/test/resources/codes/grow/packages/awssecretsmanager/core/unfiltered.properties",
-      "sha256": "f2202e1bdb4f3450143ee19aca162a84bd0352efd8016f2f5721d1b92e840276",
+      "sha256": "8186dec855481651f4eaab422c36e687422da1eb08356f2c8bb2e0c899434b48",
       "generated": true
     },
     {
@@ -1190,7 +1190,7 @@
     },
     {
       "path": "python/Makefile",
-      "sha256": "27f0c27bdd8826f96d9099c3c999a5c92eb3b06a01d8d8f22335c0cac972fcb2",
+      "sha256": "cc55cfff7e83333c8484235beddbc3aa85a7344a3e0f62672bf753d2adad545c",
       "generated": true
     },
     {
@@ -1245,7 +1245,7 @@
     },
     {
       "path": "python/src/grow_aws_secrets_manager/AGENTS.md",
-      "sha256": "22616b650546a315eb3a34c8a21ba278ebedaf8a17822c3465662ed95e43740a",
+      "sha256": "74bee583417f2356b3d23bb51f2b87eeb0d84662f7878076744da6190af37829",
       "generated": true
     },
     {
@@ -1255,102 +1255,102 @@
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/__init__.py",
-      "sha256": "01aca99ec31a5b8d205ab464477c0ccae29f09af9bd6f7e5506fc3e9c272005c",
+      "sha256": "61e4819d15486f142c435cf839faa956572bd8fbb9d3ca70f3251a9e6eda41eb",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/cancel.py",
-      "sha256": "075661ac852f2f70df90e0ee8600b02427543e893db8649feb559324e3ed48a5",
+      "sha256": "d955d95720d46b94d31c241c7c0b717fce5c970da547e49209c598bcd2c8e985",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/config.py",
-      "sha256": "b527af15e8bedd037ebcc2cdf0c8baccb4148c6c3d3dc7ed4b6cd36b12dd2948",
+      "sha256": "3a6296c2d3913edeb169860617d39429342f3440dc5155211cf3661aa1221dc2",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/env.py",
-      "sha256": "65d550e8e6d51de61f41b99667ec610eb131db33786fddb2aecb294dbc7a2f10",
+      "sha256": "382a6a944d159308fb18d40dd39d6c3a914ada7add71c92459bec0526af9a1ad",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/errors.py",
-      "sha256": "92726c1418e05809110a8e0382e63aefbaf78661620740f53285e50faca707d0",
+      "sha256": "c47b3c312423411d588b5902a00fd97fe6800062025271e93b69e1dd12b14a39",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/health.py",
-      "sha256": "6882db633b0993f31020340290471de4958be9b42d8727c17231fb950c08ba65",
+      "sha256": "d659ec5f7dbcc15251d4ca5d79253a937b3a394b856261dd17dd3b4d059fc222",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/hooks.py",
-      "sha256": "8ef29cb946663cc9f72ccb8f38a18be8fcbea7642013ddadc30fc839b86b7b0c",
+      "sha256": "a5318477e7180d384826218da3e63b213edf9dc8c847f8b5b89e6c0d1134d781",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/http.py",
-      "sha256": "2018e7ada82b86e8792478b59e1604bfbd9c6c288b4652213aaeea5cdad14c1c",
+      "sha256": "0548e6887bb36facdf178c640fb43e99a3cf76b52a7413231653a6f4f00933d1",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/redaction.py",
-      "sha256": "422a28015f52d77f2b1d12555380d2004646cc5eb88a3dba93d7425236cad3ac",
+      "sha256": "6af7c3fb7b17a91d3fa97219bb87baeb7dc0f8cfa53903b55f904d11f63e9166",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/resources.py",
-      "sha256": "e141b74eda41e1ec41a0d0987805554354d3c85044fcc6d71df862ea4542445c",
+      "sha256": "043613155ca5e5271866fc9b5e7d86478e40752dc384c3387108e7dee1bd45e1",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/retry.py",
-      "sha256": "e62c6e53f401ff5f9576a09529e2e17fba1b8d1da8ddb366122b92061cafdf17",
+      "sha256": "e7ae96d1445b5e4265efb193019e394249c20524eb0c170c70d97f321f00bad8",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_core/useragent.py",
-      "sha256": "40de570ebb01012465271fe83b4de7dc97c99ca311f5e15fbab2e3db3c1c181b",
+      "sha256": "b51a9ac7664630800bb5426bb98e2f4863d393d99bf7fd30e2ef86b6b0eaa5cb",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_secrets/__init__.py",
-      "sha256": "677a6f846581da13c8901400fd4859f72b5af3b6fa8bdce0d792983e4e922563",
+      "sha256": "13017ca80187f1ed3be5359cc41c3ea205e1f5a739a2172272f334d123d3357f",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_secrets/base.py",
-      "sha256": "13a04dcbdaf5f3cd5c446b1140836b74ee3ec299967bcf690eb039437d28e724",
+      "sha256": "99c70b686a6d5475350a3c01dda3c5d6c7b7bdde20a675b9b1a08735fa6fb563",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_secrets/cache.py",
-      "sha256": "7ee2e449650ace402f3d062ed0501d43b2fda5120dfdf4c5fb0397b22f9ca98e",
+      "sha256": "ce8930a7840b09fbf9862bfdf90654dfd008cc957e8a90b2d3d14b013fd49805",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_secrets/load_config.py",
-      "sha256": "262154708c0dc131398919c2bbb0568e816de3fc1351ff89a524dcc83ae9e617",
+      "sha256": "303d9a7b6d143e1f660c3d368727f8f97fe297f50b74e0d2faf9996ee4e4d6db",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_secrets/parse.py",
-      "sha256": "20cfb74a3e62a071c621c24f8dcce8fa51f9e5b691c178b214779f6ca413e6b0",
+      "sha256": "cceb0dd5eec02a3d0ea23d0542d9df5599c6374f92f84df2976c3a0adbca75e6",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_secrets/provider.py",
-      "sha256": "3e8ce2e33e9243b592a6957a183d7052338d3576208969c6853c7e30ec71c566",
+      "sha256": "21c7ca84a51ebb30f5fb335547d27b064490ec514bb583decb3cd1360ee57430",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_secrets/types.py",
-      "sha256": "c44fd5cfd2bf409d9fe70b555e0123df455dd5096e3995d1e6dfc2bc14003b98",
+      "sha256": "802c06d556bbb96e6bc9dc58dc82eb9f112b4204817148cb0bcb59a719bd019e",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/_secrets/watch.py",
-      "sha256": "993f77802dcf8e582b7e2d158e5f5e3e41ff00fa97add92f2569dd27d4cf0697",
+      "sha256": "17b1d72709f26d1f97f85115545327452e2ec64d9bc8b538795f346d84bf3129",
       "generated": true
     },
     {
@@ -1380,22 +1380,22 @@
     },
     {
       "path": "python/src/grow_aws_secrets_manager/testing/__init__.py",
-      "sha256": "84f61ccde78fc83ebb670f94f0145bbdb64aacd27f4cb5cc445db55477205eaf",
+      "sha256": "31fa7e9f49d7e3d2a877f10439955bf695f74c8d325b7900523ab53b0f4b8e01",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/testing/runner.py",
-      "sha256": "8bda98f92eaf3301646ab1c698ef24d4b90b72d65fe41ab316141a4d65ad40ea",
+      "sha256": "54bf9f4454ed4d0d021820152d8cf63705af9cdea6a531ca5a8efebd42c574d0",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/testing/secrets_conformance.py",
-      "sha256": "1d3ccb456cef8281442e7f45b3a718d3789b19d51f0912196f5fcd195a146ade",
+      "sha256": "84dc699b39049f3e42255a3b1355f93ee7c6b83c7d809dbf1440c4e4ec142eac",
       "generated": true
     },
     {
       "path": "python/src/grow_aws_secrets_manager/testing/secrets_memory.py",
-      "sha256": "085464de653ead3e520bed762410cfd0f3db2373946c10e5e065881b392313d1",
+      "sha256": "63b078cac7a6f758b0bfb2653b19bbfee39a7abfa788cacdb1514dd2963ca8fb",
       "generated": true
     },
     {
@@ -1430,7 +1430,7 @@
     },
     {
       "path": "python/tests/test_core_options.py",
-      "sha256": "ef5ea8a1cce388fadc5527b228ca9f5f75ba28cc37f74454978a01fcec02f3b8",
+      "sha256": "a98cd6ea5eaca41463c7bf5c0caf61b4da5b5d118d9aa76231b266d0a5bfce48",
       "generated": true
     },
     {
@@ -1445,7 +1445,7 @@
     },
     {
       "path": "python/tests/test_secrets_closed.py",
-      "sha256": "d02636e35766b3e218d5297df735a0a9a99d38d84a0e41aae95a23d97fac19de",
+      "sha256": "f88b085dc59f70e630e6445dd044916cd28b53d200e46276e3a06c327a307f87",
       "generated": true
     },
     {
@@ -1460,7 +1460,7 @@
     },
     {
       "path": "python/tests/test_secrets_load_config.py",
-      "sha256": "fe8b084b77a5caa4ec0ae9a44d5867f986044a0c728cba4aa8bbe02e28811b6f",
+      "sha256": "d342db060c7140026e5140ed17bd2b44a5d4bbc198c91a3ffc6c952674281ecd",
       "generated": true
     },
     {
@@ -1495,7 +1495,7 @@
     },
     {
       "path": "rust/AGENTS.md",
-      "sha256": "33318a21f9302c74b5f955d41b2bcc41af3ec3676573f5271bf42a494b94530c",
+      "sha256": "712608b49c07f26ed400ab93628a761de483f87fefbb771e290f1faf1caee7df",
       "generated": true
     },
     {
@@ -1505,7 +1505,7 @@
     },
     {
       "path": "rust/Makefile",
-      "sha256": "12a6ecae56aef858d5df57fcfaabb6c59a76445c7ea8b2b1d98453092a9542c6",
+      "sha256": "bc708909cea405b5ca513eb1707a51e9bf3cae57675410d29c8fcfa7738e77d4",
       "generated": true
     },
     {
@@ -1515,7 +1515,7 @@
     },
     {
       "path": "rust/deny.toml",
-      "sha256": "3abfaf1359453196bf632d7e5a4c1716cdb322c92bb9976d4458af8f0eb072ed",
+      "sha256": "bcc8128d849baab4861ed920495e9a41a70bf7de098d51733ec833c669b80411",
       "generated": true
     },
     {
@@ -1555,67 +1555,67 @@
     },
     {
       "path": "rust/src/core/clock.rs",
-      "sha256": "ab146139e6b207b4d48a727e34eec6bc5bd1c06641998c1aff344d7dbe6bf073",
+      "sha256": "c1d8d311989daf31ed067a47b7feeab233a3d64c249a6466b34bd7df520d9cb8",
       "generated": true
     },
     {
       "path": "rust/src/core/config.rs",
-      "sha256": "8c226b773e110b6a0c8a3c75659b55b85611673384517fd413f9c3e192a4bbb9",
+      "sha256": "ba3a1ee1fa8011625239dd7c866c329eb879314bb5cbe768328593d0a4b8081f",
       "generated": true
     },
     {
       "path": "rust/src/core/env.rs",
-      "sha256": "62ad039caf306394ec0005f7b516a76423c6cf7d476eff30ee489ceab2c27879",
+      "sha256": "51ba1e19bee5e59c6874bab02e7ebca80ca96a6ed6bd420851306790d4015831",
       "generated": true
     },
     {
       "path": "rust/src/core/error.rs",
-      "sha256": "e897a9f1611c91e08ecb2e262c621ca623151b398b398237cc2271fb2c45deda",
+      "sha256": "a532f7f458286fa1d3be35f3facbd7fe9cb36dcf920e151b951a458b65bca8a0",
       "generated": true
     },
     {
       "path": "rust/src/core/health.rs",
-      "sha256": "4409032ec62036eff9da20bff7693174ee7ef1fa7f4134e84cbcb3460e68bb18",
+      "sha256": "dd0b6b9b2451b6648aa575903207d4f09f74ddc2214467b334936c276d2b6400",
       "generated": true
     },
     {
       "path": "rust/src/core/hooks.rs",
-      "sha256": "bbb89bc2e6e50b24522e1b34ae8a6aec7e1388e91a7c12947b5fd7c90bed83fd",
+      "sha256": "0d6aa81004b7c89b930fb5f9a05875be1e61fa056471954048a443a04e2c5241",
       "generated": true
     },
     {
       "path": "rust/src/core/lifecycle.rs",
-      "sha256": "d648e368bc7f4cce0ee23065807f353864b9e2b302119146d8e5f699be7a5aea",
+      "sha256": "7ef2bdc75b91212891905d1da8cc014d37231445ab467a4f5c4c4c6f4160e215",
       "generated": true
     },
     {
       "path": "rust/src/core/mod.rs",
-      "sha256": "d7f40693287096c91c151b27b4bbb7c731a65dd381e8c4b9c876bbd02edbafb6",
+      "sha256": "a6fb3d04d52a12e3bbb15cceb79102a0e72c94b59feeb1f5154ced551deb746c",
       "generated": true
     },
     {
       "path": "rust/src/core/poll.rs",
-      "sha256": "84e0a8556b43ae512653f9872285a47eb12f8513ba8322efa6430991ebe3b00b",
+      "sha256": "e1e61c9d23f18793beffe4533dde29dfa7db758221cf411be0da254e8c024450",
       "generated": true
     },
     {
       "path": "rust/src/core/redact.rs",
-      "sha256": "5215fbd012afb825c0ce2d24e0d2d10e962fc13a61e62a709c3afec9a97b25ad",
+      "sha256": "dd12d199c486f80e99fe23ff52ab45d9b4cb068307f1a2795c1905ffccf640ad",
       "generated": true
     },
     {
       "path": "rust/src/core/retry.rs",
-      "sha256": "f3769209f03f5581a045a0a6f4961bff84b020a56e970730e84631ebfc3c4369",
+      "sha256": "6a69112bd4619c68889b80b17cd1af60bd00d777ab9469a66a54fcda1555461c",
       "generated": true
     },
     {
       "path": "rust/src/core/secret.rs",
-      "sha256": "ad5266d6608a37e08dfc7547ccda12bef957f51d8e6109958a05cd1c3eeeb1aa",
+      "sha256": "a2eaaa86506b9a7c305e3b0bb7e41753c68fb9277f2861872ce7ddc9ced8f5ff",
       "generated": true
     },
     {
       "path": "rust/src/core/transport.rs",
-      "sha256": "d8ac43335140a475ab2cd24871a72f1b2ec139328ae3f4ec69722e4a667a1d1d",
+      "sha256": "d57f64ff266b99ef40778b22badf88ebfde8e6a3c58afbecb01fb5d65271a04d",
       "generated": true
     },
     {
@@ -1625,67 +1625,67 @@
     },
     {
       "path": "rust/src/secrets/cache.rs",
-      "sha256": "b10e477b665cdcbf17ef64b121381faa3520c9c6b30dafc08cc074a1ed6195bd",
+      "sha256": "bb87333d9e3091e25c1977977e54e7b0186b76051adcb8fcc686270ea040cc34",
       "generated": true
     },
     {
       "path": "rust/src/secrets/env.rs",
-      "sha256": "7e613c957b3b98340e9f2756d9dc0eb15c8e3f6952c4026b21a4b144a4e16a07",
+      "sha256": "5053c05aa2fbde183ae5d46cb2f03bf22080e62f7a495aa78bf94201f9e65d64",
       "generated": true
     },
     {
       "path": "rust/src/secrets/load_config.rs",
-      "sha256": "dbd401b1f32aea8e70cfde2c2df0b1c737befa79ea37df52b966aa7a32f56798",
+      "sha256": "517889603e37e017fc3fc1ee1032b2fc30502a20d3044b81000de36de31c1636",
       "generated": true
     },
     {
       "path": "rust/src/secrets/mod.rs",
-      "sha256": "8106ed5f2b77c90680c52fa12976a68b28589d1d19ccacaf4bb8b2deaa88dd10",
+      "sha256": "ca80b83c25edf73549cb9f64d0f6a89aedf564b02c6227e3af4b435cecff1dd2",
       "generated": true
     },
     {
       "path": "rust/src/secrets/provider.rs",
-      "sha256": "baaf357f6090044a8ec42b56403c4a53ccbaf538e7fbd505d14ee71bc1d2128c",
+      "sha256": "8991fd4eba3fc40763d107815b640e471debea3fc902eb2d96de085e0bf1974a",
       "generated": true
     },
     {
       "path": "rust/src/secrets/value.rs",
-      "sha256": "937164853a3a2b16c1810f2668c36abf2baa95a8b3d3bcc41b17c339d2e10f24",
+      "sha256": "e2ffb5f2677dbe7c6f8ed8129da7dc8ddcb096e1e2262752a30c46b9406ed8c5",
       "generated": true
     },
     {
       "path": "rust/src/secrets/watch.rs",
-      "sha256": "38661620a53ba6875c4ce8da2d29607512e27113b9e4aca3df35a7892b449762",
+      "sha256": "6508f5907707a25ceef547b2a722198d47feab663ed92f5349236ec60a0eaccd",
       "generated": true
     },
     {
       "path": "rust/src/testing/core_ops.rs",
-      "sha256": "33ba8b1179e9c3656da7d889f00a587a050f9ed67b08170e355de523aba83e69",
+      "sha256": "c4e011d9d88dc0c254f261655fa28146964ff2dc5b8a6338c8fc9a52aa084af6",
       "generated": true
     },
     {
       "path": "rust/src/testing/expect.rs",
-      "sha256": "ef444d60c9c9df7c2f68a0289b62d63f9e42a668a04953bc9f231a5af2b40eb1",
+      "sha256": "f7eef3b2da4fad3c47bb76a5f33cad5af0beba61a1794098e251206ab98043c2",
       "generated": true
     },
     {
       "path": "rust/src/testing/mod.rs",
-      "sha256": "5c6520b01b847cce3b21056c9250804cb3edfc4886a94d0921a1c7d68668c43a",
+      "sha256": "140dedc6aaf8a1d6aa6a2136b08d69c01645319fb20d3fa9eb03b99c4e9108f2",
       "generated": true
     },
     {
       "path": "rust/src/testing/runner.rs",
-      "sha256": "d3bc599c09d8cee07b9414e718cfe3c1bd69efd35c4e5f7bf260ca81913b8f18",
+      "sha256": "10756957abdfcbbb9317a3050b55810af7306ecf2e7b533e4f2cba7509bd0f3c",
       "generated": true
     },
     {
       "path": "rust/src/testing/secrets.rs",
-      "sha256": "9059c681d341041826250bbb8a5d4d7b44c3b4b747f55650fb893a60d93a0259",
+      "sha256": "4e17079e3bba751301c4ab2e4613ca3066c2ec0fdfa53caa0cd6a94d95ef3053",
       "generated": true
     },
     {
       "path": "rust/src/testing/secrets_memory.rs",
-      "sha256": "37173431d4fecb34eed631b2e8733d8bf1e4afdc6f6fdf79d4bcb048bdccad35",
+      "sha256": "c1d7f18fa824044f31145822a4c4c3a9387a1243189ea0f2c00e744d51df8ac0",
       "generated": true
     },
     {
@@ -1705,7 +1705,7 @@
     },
     {
       "path": "rust/tests/common/mod.rs",
-      "sha256": "8fc5bf1ce2169c87cd23b1ff17e6be6cf46ca40eea91c34e2bcf6ee9ad31b6df",
+      "sha256": "cc17608ed982085a8ab65e3c25e8bb6bcd999644ffb84cbb1c245b564c0079ba",
       "generated": true
     },
     {
@@ -1715,17 +1715,17 @@
     },
     {
       "path": "rust/tests/core_logging.rs",
-      "sha256": "be1dce8597e312be8e18148fb7b1bed9bfa918cc14296ceb907ae52558e55d94",
+      "sha256": "ecc6d100ab24f6bb33f1f8e835babf0b55a2f1135df227d24605ea4c1fd581b0",
       "generated": true
     },
     {
       "path": "rust/tests/core_transport.rs",
-      "sha256": "b3bff81e25670d9f2be446d0dbfefbfe58e97aa19d6096b219cb4cc71385f6d5",
+      "sha256": "2ab8de3dd7eb72decb3f84f8f2598e696f67c007e136f8bc9fc21046236a4d2f",
       "generated": true
     },
     {
       "path": "rust/tests/core_units.rs",
-      "sha256": "f29bf452ff72d3fd9d7a47dc1651e1cdbccc5d370cb3ee7fba814ab31820f843",
+      "sha256": "c3c6e446699834a9dfd73e51c6c6f1a914c38b36d39208eb1df239df03c601cd",
       "generated": true
     },
     {
@@ -1745,22 +1745,22 @@
     },
     {
       "path": "rust/tests/secrets_cache.rs",
-      "sha256": "d61ed72266fdb765690511aec63acbdb1cc81eead1ad2f4a878643adf9d80710",
+      "sha256": "b4df1dbcf4de359a9c284f832d1a6199ae648a09ab91138b087d628613ca0bb7",
       "generated": true
     },
     {
       "path": "rust/tests/secrets_conformance.rs",
-      "sha256": "e3b4d982e78394f5969f6f6a1dae6d08ecb0af00003583e7b6308699c06d8770",
+      "sha256": "49b473ff6b0c1d1855293ec9d14b0b4910a50020968bebe18ff5ae3d91fbd99c",
       "generated": true
     },
     {
       "path": "rust/tests/secrets_load_config.rs",
-      "sha256": "5ee6c5061576591af622465be53cbc03a2013596fd7d9f58f6036071627061e5",
+      "sha256": "47453f84a95f0b67cfce621e4a4eee274936e2c267e1c20f315211c9b2c691a5",
       "generated": true
     },
     {
       "path": "rust/tests/secrets_provider.rs",
-      "sha256": "3997e1cf6db1bae283c0389ba813e8ded55a261d8f5c7fb84e95debb37279b01",
+      "sha256": "5860dc54631d737db6fe25282a3f51c4de9dc161bf6c160aaeaa0c1e4c477304",
       "generated": true
     },
     {
@@ -1790,12 +1790,12 @@
     },
     {
       "path": "typescript/AGENTS.md",
-      "sha256": "f73e8ac7d78115d02aa72ce37e9ff66f7c3756a68d2a3cd154cb0b8177dc3e39",
+      "sha256": "8ff879c8103675461158f2f704e70298dbb8eccb16e307a785bc6fd31e986ed1",
       "generated": true
     },
     {
       "path": "typescript/Makefile",
-      "sha256": "e9a36be7d7d04e031ac8d8b10229a9047b41c5984b4a657dd76880ae9a0f76de",
+      "sha256": "a5f7a095790d6f9474d2ca8a701e270287b2feb9dcec33731ce9f53706c9746f",
       "generated": true
     },
     {
@@ -1860,62 +1860,62 @@
     },
     {
       "path": "typescript/src/core/abort.ts",
-      "sha256": "09cbe8ad43482753a716c206f1818455914931493157ff93f8d07c4a61bf18f3",
+      "sha256": "dda92c76c199a03c61364c4ccefc8e8abae343d8ecd38a3d66e94e26e05d5ff6",
       "generated": true
     },
     {
       "path": "typescript/src/core/env.ts",
-      "sha256": "a9ac20c650d25b55287de26646ac5503f76321cd077e6fc998d97e229d13338e",
+      "sha256": "700e001ee6a38019e98b05a0fa8c2603edcd939743df8c5c4a701933f6b35c72",
       "generated": true
     },
     {
       "path": "typescript/src/core/errors.ts",
-      "sha256": "d58b0109554cce7c1a3eea08cf5f385a1c26e5604d849f1f4a980dc94d142c20",
+      "sha256": "4b0707ced7cee274df43c4eeac7368f5c53df4216fd4b3eb374f96be1589c6df",
       "generated": true
     },
     {
       "path": "typescript/src/core/health.ts",
-      "sha256": "29c8af431004180b4407cd87a8bb92b2a57273f4f60ad1df1d9274e24878df34",
+      "sha256": "42183b7867184252a05f606c3eea2044dba4156200762ac437b3f3b88fefb0e0",
       "generated": true
     },
     {
       "path": "typescript/src/core/hooks.ts",
-      "sha256": "90b1ea9f5b8dad4992961b586ae8dab6856cfebdce8378ca30bc22ff82e7c871",
+      "sha256": "0455379022263a68ecbd0f0caa9596b91b4535aea46d9231c14de9557ba9916e",
       "generated": true
     },
     {
       "path": "typescript/src/core/index.ts",
-      "sha256": "3befa5aed2ff7284fb1d9eddd00ef226a774150f62fd877e804cf89b5f24eac7",
+      "sha256": "1288cf23285b329ac674303abd4d42b7883a2ac3890e738bb4ad8153fdbaf3a5",
       "generated": true
     },
     {
       "path": "typescript/src/core/options.ts",
-      "sha256": "1f49b4e2ae07b03f4a94fe5906090c153dd18676f6761879e8ee1a281e7b6255",
+      "sha256": "3334e121c05f9ca10b20388d9cf6628c8b2d9c28cbb355bb795843da01e158fc",
       "generated": true
     },
     {
       "path": "typescript/src/core/poll.ts",
-      "sha256": "12744f8704f7fc16903d0ad64ab4a226f4aefc2d47e0250fa15d88ce7a256405",
+      "sha256": "d9e59a65a214297bc51da23b36b0d820c70e3a8cd81ae5394fe0cd8b0d049c88",
       "generated": true
     },
     {
       "path": "typescript/src/core/redaction.ts",
-      "sha256": "9fbbce6c3087f077f3c8637570771fe3b847003a1d91d9ec1262167c4d13daf5",
+      "sha256": "d2d067b36bb7ab498f4924e4481f9234cd1b05464e0e38656f8ea96842753970",
       "generated": true
     },
     {
       "path": "typescript/src/core/retry.ts",
-      "sha256": "510b94b1dccc47abe4af9146325fff1fd03074e0914bbeac49a1b946efa6c616",
+      "sha256": "11cf029c74254b4728a0b4111cf657a3ad6550efb365e04b1e823bfc8335d0dc",
       "generated": true
     },
     {
       "path": "typescript/src/core/transport.ts",
-      "sha256": "9d787866de37b2578e7381dbd1492e5e72fb886814893691f4bc89f252b4d420",
+      "sha256": "81711388d8845e08e6d45c19f93b83fb84113c1fd2f63833702879f49c41ffee",
       "generated": true
     },
     {
       "path": "typescript/src/core/version.ts",
-      "sha256": "3c65834f3ec79909d26f98f65e9ba56bff93aa836cf92b7f6fc9ba17df9f9142",
+      "sha256": "4db7dc190215d2420ec464587fb7e8a14c74b3e7053ed50fdf3e7fe07e1d5fae",
       "generated": true
     },
     {
@@ -1930,42 +1930,42 @@
     },
     {
       "path": "typescript/src/secrets/base.ts",
-      "sha256": "dd5d67ef616f7fbe8d8cecef9a0d384e5408074dd9673513e23641d867d8886f",
+      "sha256": "398e7599c16ee56aa8d844604951b3352b410a623bbebea494125e640a9fe1e3",
       "generated": true
     },
     {
       "path": "typescript/src/secrets/cache.ts",
-      "sha256": "499780b7148b258f40999ae9695110112cad3d18e83a51ca9cbedab647b51b27",
+      "sha256": "7c436baf8ffc9739000866231510060953f5ab6db5ace461ac51d109fca4713a",
       "generated": true
     },
     {
       "path": "typescript/src/secrets/env.ts",
-      "sha256": "95e88dd8b0b37aaad3f36c58c5eceebe71916b0304a47f9f1c0a1379305e572a",
+      "sha256": "b80887693a15eb2c28ea1a88717e13a417314a5ecd48a24d5c5ea60549b239d2",
       "generated": true
     },
     {
       "path": "typescript/src/secrets/index.ts",
-      "sha256": "d2295edc2dac20dec3efd2415123aaf922825ea656594bddc387f3201e365d2f",
+      "sha256": "8f8b99b3a334d4f904cffc92f9431ab00a812e51c768758e77d516733be8d543",
       "generated": true
     },
     {
       "path": "typescript/src/secrets/load-config.ts",
-      "sha256": "84ba5694f39c3c04c2327f20fe8c59ee10e0d071621b52a6b03ba10bb7ae9cd6",
+      "sha256": "26e543efda1bd0abe94ed4bdc0f93d1a00baa978c8e325d6520fa1cfb7847d6d",
       "generated": true
     },
     {
       "path": "typescript/src/secrets/types.ts",
-      "sha256": "e0d42bba2707ea43bd72144bf46cddc5b0b7a2a6b5f04bd0a0edb2de6eb868bf",
+      "sha256": "ad4b50929d7ca946d55d69a1678040b69b6b129ca1d7eb72cabf642f9190e958",
       "generated": true
     },
     {
       "path": "typescript/src/secrets/value.ts",
-      "sha256": "726e4aaf3854cf8c86d1cd4e926ee6c1e78d76401eac4662388751cb0d8ddbd6",
+      "sha256": "1b4e307f09cfe30dc2a61259989fc47fb0cc87affd121429448f4306128afb51",
       "generated": true
     },
     {
       "path": "typescript/src/secrets/watch.ts",
-      "sha256": "2e28579f13bd2756cdbdd01b957745c8593f64152030dccc2acda2690f1195e0",
+      "sha256": "eb82e83d971cb851fa4929e3398a1417af8f65e401d49f93ac09af3a7c9cc4be",
       "generated": true
     },
     {
@@ -1975,37 +1975,37 @@
     },
     {
       "path": "typescript/src/testing/core-ops.ts",
-      "sha256": "c52457ce69df229c28bfa2470a42c35a9f775b41dd880f65a843c360f87c0f82",
+      "sha256": "f5dee493968a67743fd1eccd18d49e836ecd8e263ffe3015e58ba893967f97f8",
       "generated": true
     },
     {
       "path": "typescript/src/testing/expect.ts",
-      "sha256": "9604c1a3c6d5e9233190a8141abc1cd887507322f5ee075f27ddbc4eedb988c3",
+      "sha256": "5f7d7ff081e5b0877a267042d8164133d1f1094685a077aedec7ec2b1e9c2259",
       "generated": true
     },
     {
       "path": "typescript/src/testing/index.ts",
-      "sha256": "76585523aae75f6215748864bc8b50556a14b8f640a87cba42b95a124094fb4a",
+      "sha256": "842baed000ed8d3e0cb866ae823020f4ab8dac6b4238bb163d676c5a147b2a73",
       "generated": true
     },
     {
       "path": "typescript/src/testing/ops.ts",
-      "sha256": "8363632126accc4fa1991592d89cae83a9dc818d7fcefe53f71c6fcacc198111",
+      "sha256": "7df915b6c65a0f177ddef2d1228ebd4fc01c543ff439146362064025cbef4bc1",
       "generated": true
     },
     {
       "path": "typescript/src/testing/runner.ts",
-      "sha256": "ed705ce29882c12ede57e1726e035c1678f0e9ca1c72ed4d44406172527c64a9",
+      "sha256": "8ff54055a407e3b3b446e566a79f52bfe8df27bde2b4121c62629339be0e2159",
       "generated": true
     },
     {
       "path": "typescript/src/testing/secrets-memory.ts",
-      "sha256": "f5560e923e7a9d7219d3b3213065554793a3456291f250939f78996509ac37a4",
+      "sha256": "ca018dc96aefc8547c1cbcc7756c74b839778929ce3277173df13bb9c107eef6",
       "generated": true
     },
     {
       "path": "typescript/src/testing/secrets-ops.ts",
-      "sha256": "54910a5e7732fe566ba2bfeb90851b28dbde98af5867092f189917c7c842e15d",
+      "sha256": "fede915112cb6ce347161ea004015cc78341a870d81f13cd237983f0d0d5c9f4",
       "generated": true
     },
     {
@@ -2015,62 +2015,62 @@
     },
     {
       "path": "typescript/test/core/closed.test.ts",
-      "sha256": "2ebab6d6d9fb0996cf1a66b67356dfad8e43764d7a6634a08a70ce9b990b0427",
+      "sha256": "5c201d289c13a8168c3f7737fbd778e5aa7aab06c001046a1bee5bd60988631a",
       "generated": true
     },
     {
       "path": "typescript/test/core/env.test.ts",
-      "sha256": "0d409f3d1e87b33040aa088d3dff87ab1734967031e2b8756f9b11b48799106a",
+      "sha256": "2fc953ec0e9628f4b66076abb43ea0c46ad5a6ead098917f9450a08b5e354bb3",
       "generated": true
     },
     {
       "path": "typescript/test/core/errors.test.ts",
-      "sha256": "43a5662c7f2d96e68ad7d615b8233c726cf1d3ab3baabbf51e8e1e108a395c24",
+      "sha256": "b4ed4b32c8762a0bfcee5682c0e4d2db4222d5c15f4936cfbd6b0f7c4a5e68fa",
       "generated": true
     },
     {
       "path": "typescript/test/core/headers.test.ts",
-      "sha256": "062acb7c4d773508361f775e32ba75d5395ecbc3d1f3047467df1c9718eecae3",
+      "sha256": "2b7527b682c618b70cd808ca03d602dbe6e4cf4256bd4e0ec50a02011f4fe541",
       "generated": true
     },
     {
       "path": "typescript/test/core/misc.test.ts",
-      "sha256": "98b21d145074a3c2ae2788c9febd31bba71e2a67ffba1cb1c3b3835cde5102d2",
+      "sha256": "27c0c2a5ce06d5701b364b6c388033b99cd703eb645647d71b49f41895173db5",
       "generated": true
     },
     {
       "path": "typescript/test/core/redaction.test.ts",
-      "sha256": "66a73953ea39517922a33446b9644d39706f0294f52b30a3264db4ca44673c07",
+      "sha256": "4d99148147e581581b66007766e96e7ad752691469fbe5bc0f89adaddd4a7469",
       "generated": true
     },
     {
       "path": "typescript/test/core/retry.test.ts",
-      "sha256": "e82148b1680436979866b570f4c379ab3fa11557a93469e669b8149f8b2551bb",
+      "sha256": "01a42ad21ff86eb7565e9f33dc4d59840030ac82f04676c9dd2bc84e76dff6a5",
       "generated": true
     },
     {
       "path": "typescript/test/core/tls.test.ts",
-      "sha256": "3f56af28fa133c93307520178a572f6b3a2b0331f8fababd297fb8a67793dee6",
+      "sha256": "af2076006d2b5bcd53693870b958327c43ffbc7503fecbf197a7395c42ba3329",
       "generated": true
     },
     {
       "path": "typescript/test/core/transport.test.ts",
-      "sha256": "7ddc969ab315b891318a1218b0c1aacc00b5d8f4dd2eed1a19225d2191c7f540",
+      "sha256": "0b8280347ed7ef58e88d4be1b9da3afc8776cb407dd54d7a34505321f6936b18",
       "generated": true
     },
     {
       "path": "typescript/test/helpers/logger.ts",
-      "sha256": "df796b3c3673dcc47114008556fff2d5a54c6594471fb648fc43ef8ee2ebd2ae",
+      "sha256": "376e717d32a2c40b5f4dd79ac808f6ea3aa4c84723984ce0eff0c342eb08f9c0",
       "generated": true
     },
     {
       "path": "typescript/test/helpers/server.test.ts",
-      "sha256": "563ac32f6410de51ffe141b3f029ad87cfb151a174709adb3088ba9aeddbc4c3",
+      "sha256": "84bbf94a4efcba7d409e311a075d8ee918d802384b90d9d4fa3d28aa70c1d15d",
       "generated": true
     },
     {
       "path": "typescript/test/helpers/server.ts",
-      "sha256": "7ab06acc371f9790e8528404cffad553e8068859dfa8bd80f42510cdbc6b28a4",
+      "sha256": "31a24e143a8b6d15f82f48da75974b78862a5170f4dae8eb1e39c77bc16a991d",
       "generated": true
     },
     {
@@ -2080,37 +2080,37 @@
     },
     {
       "path": "typescript/test/secrets/cache.test.ts",
-      "sha256": "7f9f111cf651e6bd43d8f6cd0152c162dc7117a3cce2b254dcb1e4854056d81c",
+      "sha256": "1876b7feef71f192b3201a5091de9e97eda8850314b9ca442f1c00653112097c",
       "generated": true
     },
     {
       "path": "typescript/test/secrets/closed.test.ts",
-      "sha256": "89dab44b5c5870e4a9789bfb1899fe9cf3ed5cb7e6a6bb766fc4948bcfafc29c",
+      "sha256": "46b47d420e609e3d8418c2e49125c052de43bd208986a82f65ea49023d43133d",
       "generated": true
     },
     {
       "path": "typescript/test/secrets/conformance.test.ts",
-      "sha256": "b7648c1b709875739fa4c1d83026edc5cefceaa4e9f17aefb9f598907060db79",
+      "sha256": "8e9084e0ad74a19c1c398189bc5c36855d90faea04ab64a0fafcb81fda7841e3",
       "generated": true
     },
     {
       "path": "typescript/test/secrets/load-config.test.ts",
-      "sha256": "2bd2fec2313091d6942f179c8c846acd2bed75fd8bdd408709c32b3615158610",
+      "sha256": "6b8434cf6a31a82cffd4eee064766450976f994c6af6753d5cbeae5d198a3a46",
       "generated": true
     },
     {
       "path": "typescript/test/secrets/provider.test.ts",
-      "sha256": "31593c09dba09d22c1069525304e687150226a158b7b73e55a4288b79e877c24",
+      "sha256": "46ecd48aa0788867b45c71dcbf8e6a3f5d183315ace764a97987d8e70c9daa66",
       "generated": true
     },
     {
       "path": "typescript/test/secrets/value.test.ts",
-      "sha256": "ef88c3f7f0336c8e48dfa526709a75e6b6447e3436193b6cb4d404583b33446a",
+      "sha256": "7c4a330fb69586cb8578a5dd049fe72577ae2dffdbba63e31c28929e063f40f5",
       "generated": true
     },
     {
       "path": "typescript/test/secrets/watch.test.ts",
-      "sha256": "dc8101f3ebff31f5f253fa5af20980c7324592b1cf6aba9cb10b4bf586f24696",
+      "sha256": "c43a8e16de91e46c302dbfc65da9f70d6fbebdef08d12b17945e654c1b3e75b0",
       "generated": true
     },
     {
@@ -2120,17 +2120,17 @@
     },
     {
       "path": "typescript/test/testing/expect.test.ts",
-      "sha256": "8dd7b1ba826cf2fb9cadae52c8e1f47542dadc47906da53d4839fc98609c98a2",
+      "sha256": "a3d74f8b71f6521067834d957de758ae609b5d2ccb964dd089c837b4e2e05afa",
       "generated": true
     },
     {
       "path": "typescript/test/testing/runner.test.ts",
-      "sha256": "ab3474dc66b19da8a4619b1c84c0bf73b1167ebd9a57ab77604a8407b127f545",
+      "sha256": "718e26dde160f154f05ad795ba5b66477579814293e5cfa2da66c88cbd4052c9",
       "generated": true
     },
     {
       "path": "typescript/test/testing/secrets-ops.test.ts",
-      "sha256": "509f309b574f9c5dd93e65ab8794386bc923dc0849697cb7835a4995c7f40d3e",
+      "sha256": "72565dc04d14b21061027332fd58268dae8f0f319851cb3cfbd378869f37cc08",
       "generated": true
     },
     {
