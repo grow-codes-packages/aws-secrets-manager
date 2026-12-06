@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/aws-secrets-manager/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump the rust group across 1 directory with 2 updates ([#27](https://github.com/grow-codes-packages/aws-secrets-manager/issues/27)) ([1d84986](https://github.com/grow-codes-packages/aws-secrets-manager/commit/1d849869599e1654ef4152852209b36894904724))
+
 ## [0.2.0](https://github.com/grow-codes-packages/aws-secrets-manager/compare/rust-v0.1.2...rust-v0.2.0) (2026-11-20)
 
 
