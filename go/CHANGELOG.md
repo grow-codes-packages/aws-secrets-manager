@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/aws-secrets-manager/compare/go/v0.2.0...go/v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **go:** Bump the go group across 1 directory with 6 updates ([#30](https://github.com/grow-codes-packages/aws-secrets-manager/issues/30)) ([c8805dd](https://github.com/grow-codes-packages/aws-secrets-manager/commit/c8805ddbda90114b39e6bbcb160035b79a6207fb))
+
 ## [0.2.0](https://github.com/grow-codes-packages/aws-secrets-manager/compare/go/v0.1.1...go/v0.2.0) (2026-11-20)
 
 

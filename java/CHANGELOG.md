@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/aws-secrets-manager/compare/java-v0.2.0...java-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **java:** Bump the java group across 1 directory with 2 updates ([#26](https://github.com/grow-codes-packages/aws-secrets-manager/issues/26)) ([811fca2](https://github.com/grow-codes-packages/aws-secrets-manager/commit/811fca22356ee9d04111ef77ee2372098b0bceac))
+
 ## [0.2.0](https://github.com/grow-codes-packages/aws-secrets-manager/compare/java-v0.1.2...java-v0.2.0) (2026-11-20)
 
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/aws-secrets-manager/compare/python-v0.2.0...python-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **python:** Update boto3 requirement from &lt;1.44.2,&gt;=1.40.46 to &gt;=1.40.46,&lt;1.44.14 in /python in the python group across 1 directory ([#21](https://github.com/grow-codes-packages/aws-secrets-manager/issues/21)) ([84f1f2a](https://github.com/grow-codes-packages/aws-secrets-manager/commit/84f1f2a949ce850c6d7fadd0026c41be0ffe9940))
+
 ## [0.2.0](https://github.com/grow-codes-packages/aws-secrets-manager/compare/python-v0.1.2...python-v0.2.0) (2026-11-20)
 
 
