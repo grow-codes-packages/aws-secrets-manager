@@ -88,7 +88,7 @@
     <argLine>-Xshare:off</argLine>
     <!-- service-owned properties (versions of the service's own dependencies) -->
     <!-- @sdk-kit:keep properties -->
-    <awssdk.version>2.59.11</awssdk.version>
+    <awssdk.version>2.59.12</awssdk.version>
     <!-- @sdk-kit:endkeep -->
   </properties>
 
